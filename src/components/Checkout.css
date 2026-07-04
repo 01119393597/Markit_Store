@@ -22,3 +22,8 @@
   border-bottom: 1px solid #ddd;
   padding-bottom: 10px;
 }
+
+.checkout-email {
+  font-size: 13px;
+  margin-bottom: 10px;
+}

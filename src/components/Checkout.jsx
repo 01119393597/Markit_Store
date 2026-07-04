@@ -13,7 +13,7 @@ const Checkout = () => {
         <div>
           <img className="checkout-ad" src={chekoutad} />
 
-          <h3>Hello, {user?.email}</h3>
+          <h3 className="checkout-email">Hello, {user?.email}</h3>
           <h2 className="checkout-title">Your Shopping Basket</h2>
           {basket.length > 0 ? (
             basket.map((item) => (
