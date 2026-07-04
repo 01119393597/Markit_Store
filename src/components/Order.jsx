@@ -26,6 +26,7 @@ const Order = ({ order }) => {
           <h3 className="order-total">Order Total: {value}</h3>
         )}
         value={order.amount * 100} // Convert to cents
+        decimalScale={2}
         displayType={"text"}
         thousandSeparator={true}
         prefix={"$"}
