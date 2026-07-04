@@ -1,0 +1,24 @@
+.checkout {
+  display: flex;
+  padding: 20px;
+  background-color: white;
+  height: max-content;
+}
+.checkout-ad {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+
+.empty-basket {
+  padding: 30px;
+  text-align: center;
+  background: #f8f8f8;
+  border-radius: 10px;
+}
+.checkout-title {
+  font-size: 32px;
+  margin: 10px 0 25px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 10px;
+}

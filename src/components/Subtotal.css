@@ -1,0 +1,78 @@
+.subtotal {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 320px;
+  min-height: 180px;
+  padding: 20px;
+  background: #f3f3f3;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
+.subtotal p {
+  margin: 0;
+  font-size: 18px;
+  color: #111;
+  line-height: 1.5;
+}
+
+.subtotal strong {
+  color: #b12704;
+  font-size: 22px;
+  margin-left: 5px;
+}
+
+.subtotal-gift {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 18px 0;
+  font-size: 15px;
+  color: #444;
+}
+
+.subtotal-gift input {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.subtotal button {
+  width: 100%;
+  height: 42px;
+  margin-top: 15px;
+  border: 1px solid #a88734;
+  border-radius: 8px;
+  background: linear-gradient(to bottom, #f7dfa5, #f0c14b);
+  color: #111;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.subtotal button:hover {
+  background: linear-gradient(to bottom, #f5d78e, #e7b93b);
+  transform: translateY(-2px);
+}
+
+.subtotal button:active {
+  transform: scale(0.98);
+}
+
+@media (max-width: 768px) {
+  .subtotal {
+    width: 100%;
+    margin-top: 20px;
+  }
+
+  .subtotal p {
+    font-size: 16px;
+  }
+
+  .subtotal strong {
+    font-size: 20px;
+  }
+}
