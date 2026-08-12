@@ -7,10 +7,10 @@ import GlobalProvider from "./Context/GlobalState.jsx";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
-    <Router>
+    <Router basename="/Market_Store">
       <GlobalProvider>
-      <App />
+        <App />
       </GlobalProvider>
     </Router>
-  </StrictMode>,
+  </StrictMode>
 );
