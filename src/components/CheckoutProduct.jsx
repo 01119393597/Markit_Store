@@ -2,7 +2,7 @@ import starIcon from "../assets/star-solid-full.svg";
 import { useAuth } from "../Context/GlobalState";
 import "./CheckoutProduct.css";
 
-
+/*props */
 const CheckoutProduct = ({ id, image, title, price, rating, hiddenButton }) => {
   const { dispatch } = useAuth();
   const removeFromBasket = () => {
